@@ -9,3 +9,8 @@
  Not sure about the UI how should it look?
 
 Small ugly UI, we need a placeholder and an error image for a cat error.
+
+
+- Dagger 2
+----
+ Implement Dagger 2 instead of Dagger 1.
